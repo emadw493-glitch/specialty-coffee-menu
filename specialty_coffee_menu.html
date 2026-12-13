@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#eee4d5">
+<meta name="description" content="Specialty Coffee — Coffee, Craft, Experience. Explore our menu.">
+<title>Specialty Coffee | Menu</title>
+<style>
+:root{--cream:#f3ecdf;--paper:#fffaf1;--brown:#493322;--mid:#806344;--muted:#a58b6e;--line:#dfd0bb;--white:#fffdf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Georgia,"Times New Roman",serif}
+.hero{min-height:310px;padding:58px 20px 42px;text-align:center;background:linear-gradient(135deg,#e8ddcd,#f8f1e6 55%,#dfcfba);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.kicker{font:600 10px/1.5 Arial,sans-serif;letter-spacing:4px;color:var(--mid)}h1{font-size:clamp(36px,9vw,60px);letter-spacing:2px;margin:14px 0 8px;font-weight:500}.tagline{font:12px Arial,sans-serif;letter-spacing:3px;color:var(--mid)}.ornament{width:58px;height:1px;background:var(--muted);margin:22px auto}
+.intro{font:13px/1.7 Arial,sans-serif;color:var(--mid);max-width:440px;margin:0 auto}
+.sticky{position:sticky;top:0;z-index:5;background:rgba(255,250,241,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 8px}
+.nav{display:flex;gap:7px;overflow-x:auto;max-width:900px;margin:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap;text-decoration:none;color:var(--brown);font:11px Arial,sans-serif;border:1px solid var(--line);border-radius:30px;padding:9px 12px}.nav a:active,.nav a:hover{background:var(--brown);color:white}
+main{max-width:760px;margin:0 auto;padding:24px 16px 50px}.section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px 19px;margin:0 0 16px;scroll-margin-top:76px;box-shadow:0 5px 18px rgba(73,51,34,.035)}
+.section-head{display:flex;align-items:center;gap:12px;margin-bottom:17px}.num{font:11px Arial,sans-serif;letter-spacing:2px;color:var(--muted)}h2{font-size:19px;letter-spacing:1.4px;font-weight:500;margin:0}.rule{height:1px;background:var(--line);flex:1}
+.item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dotted #ddcfbd;font:14px/1.4 Arial,sans-serif}.item:last-child{border:0;padding-bottom:0}.price{font-weight:700;white-space:nowrap;color:#745638}.note{font:12px/1.6 Arial,sans-serif;color:var(--mid);margin:14px 0 0;font-style:italic}
+.feature{background:#e8ddcd;border-radius:12px;padding:22px;text-align:center;margin:18px 0}.feature strong{display:block;letter-spacing:2px;font-size:17px;font-weight:500}.feature span{font:10px Arial,sans-serif;letter-spacing:2px;color:var(--mid)}
+footer{text-align:center;padding:28px 15px 42px;color:var(--mid)}footer .brand{font-size:20px;letter-spacing:2px}footer p{font:10px Arial,sans-serif;letter-spacing:2px}
+@media(min-width:650px){main{padding-top:32px}.section{padding:26px 30px}.item{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="kicker">ALEXANDRIA · EGYPT</div>
+  <h1>SPECIALTY<br>COFFEE</h1>
+  <div class="tagline">COFFEE · CRAFT · EXPERIENCE</div>
+  <div class="ornament"></div>
+  <p class="intro">Thoughtfully brewed. Carefully crafted.<br>Made for the moments worth slowing down.</p>
+</header>
+<div class="sticky"><nav class="nav" aria-label="Menu sections">
+<a href="#espresso">Espresso</a><a href="#iced">Iced Coffee</a><a href="#brew">Specialty Brew</a><a href="#signature">Signature</a><a href="#matcha">Matcha</a><a href="#frappe">Frappe</a><a href="#shakes">Milkshakes</a><a href="#tea">Tea</a><a href="#juice">Juices</a><a href="#extras">Extras</a>
+</nav></div>
+<main>
+<section class="section" id="espresso"><div class="section-head"><span class="num">01</span><h2>ESPRESSO BAR</h2><span class="rule"></span></div>
+<div class="item"><span>Espresso</span><span class="price">75 EGP</span></div><div class="item"><span>Double Espresso</span><span class="price">95 EGP</span></div><div class="item"><span>Espresso Macchiato</span><span class="price">90 EGP</span></div><div class="item"><span>Americano</span><span class="price">100 EGP</span></div><div class="item"><span>Cortado</span><span class="price">105 EGP</span></div><div class="item"><span>Piccolo</span><span class="price">110 EGP</span></div><div class="item"><span>Flat White</span><span class="price">125 EGP</span></div><div class="item"><span>Cappuccino</span><span class="price">125 EGP</span></div><div class="item"><span>Café Latte</span><span class="price">130 EGP</span></div><div class="item"><span>Classic Mocha</span><span class="price">150 EGP</span></div><div class="item"><span>White Mocha</span><span class="price">155 EGP</span></div><div class="item"><span>Spanish Latte</span><span class="price">155 EGP</span></div></section>
+<section class="section" id="iced"><div class="section-head"><span class="num">02</span><h2>ICED COFFEE</h2><span class="rule"></span></div>
+<div class="item"><span>Iced Americano</span><span class="price">110 EGP</span></div><div class="item"><span>Iced Latte</span><span class="price">140 EGP</span></div><div class="item"><span>Iced Spanish Latte</span><span class="price">165 EGP</span></div><div class="item"><span>Iced Mocha</span><span class="price">155 EGP</span></div><div class="item"><span>Iced Caramel Latte</span><span class="price">155 EGP</span></div><div class="item"><span>Iced Vanilla Latte</span><span class="price">150 EGP</span></div><div class="item"><span>Iced Hazelnut Latte</span><span class="price">155 EGP</span></div><div class="item"><span>Cold Brew</span><span class="price">145 EGP</span></div><div class="item"><span>Espresso Tonic</span><span class="price">150 EGP</span></div></section>
+<section class="section" id="brew"><div class="section-head"><span class="num">03</span><h2>SPECIALTY BREW</h2><span class="rule"></span></div>
+<div class="item"><span>V60 Hot</span><span class="price">160 EGP</span></div><div class="item"><span>V60 Iced</span><span class="price">165 EGP</span></div><div class="item"><span>Chemex</span><span class="price">175 EGP</span></div><div class="item"><span>AeroPress</span><span class="price">155 EGP</span></div><div class="item"><span>French Press</span><span class="price">150 EGP</span></div><p class="note">Single Origin Selection: 180–230 EGP, depending on available beans.</p></section>
+<section class="section" id="signature"><div class="section-head"><span class="num">04</span><h2>SIGNATURE COFFEE</h2><span class="rule"></span></div>
+<div class="item"><span>Salted Caramel Latte</span><span class="price">165 EGP</span></div><div class="item"><span>Pistachio Latte</span><span class="price">175 EGP</span></div><div class="item"><span>Crème Brûlée Latte</span><span class="price">170 EGP</span></div><div class="item"><span>Brown Sugar Latte</span><span class="price">160 EGP</span></div><div class="item"><span>Tiramisu Latte</span><span class="price">175 EGP</span></div><div class="item"><span>Coconut Iced Coffee</span><span class="price">165 EGP</span></div><div class="item"><span>Hazelnut Cloud</span><span class="price">170 EGP</span></div></section>
+<section class="section" id="matcha"><div class="section-head"><span class="num">05</span><h2>MATCHA BAR</h2><span class="rule"></span></div>
+<div class="item"><span>Classic Matcha Latte</span><span class="price">160 EGP</span></div><div class="item"><span>Iced Matcha Latte</span><span class="price">170 EGP</span></div><div class="item"><span>Strawberry Matcha</span><span class="price">180 EGP</span></div><div class="item"><span>Mango Matcha</span><span class="price">180 EGP</span></div><div class="item"><span>Matcha Frappe</span><span class="price">185 EGP</span></div><div class="item"><span>Spanish Matcha</span><span class="price">180 EGP</span></div></section>
+<section class="section" id="frappe"><div class="section-head"><span class="num">06</span><h2>FRAPPE</h2><span class="rule"></span></div>
+<div class="item"><span>Classic Coffee Frappe</span><span class="price">155 EGP</span></div><div class="item"><span>Caramel Frappe</span><span class="price">165 EGP</span></div><div class="item"><span>Mocha Frappe</span><span class="price">165 EGP</span></div><div class="item"><span>Vanilla Frappe</span><span class="price">155 EGP</span></div><div class="item"><span>Lotus Frappe</span><span class="price">180 EGP</span></div></section>
+<section class="section" id="shakes"><div class="section-head"><span class="num">07</span><h2>MILKSHAKES</h2><span class="rule"></span></div>
+<div class="item"><span>Vanilla Milkshake</span><span class="price">145 EGP</span></div><div class="item"><span>Chocolate Milkshake</span><span class="price">150 EGP</span></div><div class="item"><span>Oreo Milkshake</span><span class="price">160 EGP</span></div><div class="item"><span>Strawberry Milkshake</span><span class="price">150 EGP</span></div><div class="item"><span>Pistachio Milkshake</span><span class="price">180 EGP</span></div></section>
+<section class="section" id="tea"><div class="section-head"><span class="num">08</span><h2>TEA &amp; INFUSIONS</h2><span class="rule"></span></div>
+<div class="item"><span>English Breakfast Tea</span><span class="price">60 EGP</span></div><div class="item"><span>Green Tea</span><span class="price">65 EGP</span></div><div class="item"><span>Earl Grey</span><span class="price">75 EGP</span></div><div class="item"><span>Hibiscus</span><span class="price">65 EGP</span></div><div class="item"><span>Chamomile</span><span class="price">65 EGP</span></div><div class="item"><span>Iced Tea</span><span class="price">120 EGP</span></div></section>
+<section class="section" id="juice"><div class="section-head"><span class="num">09</span><h2>FRESH JUICES</h2><span class="rule"></span></div>
+<div class="item"><span>Fresh Orange</span><span class="price">110 EGP</span></div><div class="item"><span>Lemon Mint</span><span class="price">110 EGP</span></div><div class="item"><span>Fresh Mango</span><span class="price">140 EGP</span></div><div class="item"><span>Fresh Strawberry</span><span class="price">130 EGP</span></div><div class="item"><span>Fresh Mix</span><span class="price">155 EGP</span></div></section>
+<section class="section" id="extras"><div class="section-head"><span class="num">10</span><h2>EXTRAS</h2><span class="rule"></span></div>
+<div class="item"><span>Extra Espresso Shot</span><span class="price">40 EGP</span></div><div class="item"><span>Vanilla Syrup</span><span class="price">30 EGP</span></div><div class="item"><span>Caramel Syrup</span><span class="price">30 EGP</span></div><div class="item"><span>Hazelnut Syrup</span><span class="price">30 EGP</span></div><div class="item"><span>Chocolate Sauce</span><span class="price">35 EGP</span></div><div class="item"><span>Pistachio Sauce</span><span class="price">45 EGP</span></div><div class="item"><span>Alternative Milk</span><span class="price">50 EGP</span></div></section>
+<div class="feature"><strong>GOOD COFFEE. GREAT MOMENTS.</strong><span>THANK YOU FOR VISITING</span></div>
+</main>
+<footer><div class="brand">SPECIALTY COFFEE</div><p>COFFEE · CRAFT · EXPERIENCE</p></footer>
+</body></html>
